@@ -1,2 +1,2 @@
 # Ganga-
-Ganga is the daughter of Bhrama and she.
+Ganga is the daughter of Bhrama.
